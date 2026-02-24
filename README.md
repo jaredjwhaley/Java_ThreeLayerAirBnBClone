@@ -1,2 +1,2 @@
-# Module05-Mastery-Project-Dont-Wreck-My-House
-Student Facing Mastery Project for Async Java Program 
+# AirBnB Clone
+I completed this program as part of learning to use Maven, implement three-layer architecture, the spring framework, and many other entrprise standard practices. I am currently working on a similar project in C#, and will eventually publish it once there is functioning UI. Please refer to this as a demonstration of my coding proficiency, data-structuring, and overrall progress as a developer as of February 23,2026.
